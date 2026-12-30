@@ -2,6 +2,8 @@
 
 I build AI agents and take them from prototype to production: tested, with clear limits, and with a human in control. I bring 20 years in financial technology, much of it working directly with customers.
 
+More about me: [ludwik.ejsmont.dev](https://ludwik.ejsmont.dev)
+
 ## DeployDesk
 
 An AI agent that answers billing questions for a made-up company. It searches the policies, looks up the customer's account and names its sources.
